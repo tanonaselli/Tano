@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&family=Noto+Color+Emoji&family=Space+Grotesk:wght@300..700&display=swap');
+body {
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('Space_Grotesk/SpaceGrotesk-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Space Grotesk';
+    src: url('Space_Grotesk/SpaceGrotesk-Bold.ttf') format('truetype');
+    font-weight: 700;
+}  
+background-color: #ffffff;
+font-family: space grotesk, sans-serif;
+margin: 0;
+padding: 40px;
+background-image: url('img/fondo.jpg'); /* Ruta de la imagen */
+background-size: cover; /* Que ocupe toda la pantalla */
+background-position: center; /* Centrada */
+background-repeat: no-repeat; /* Que no se repita */
+
+}
+.card {
+background-color: rgb(255, 255, 255);
+max-width: 400px;
+margin: auto;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 8px rgb(32, 32, 32);
+text-align: center;
+}
+
+img {
+width: 150px;
+height: 150px;
+border-radius: 50%;
+}
+button {
+background-color: #000000;
+color: white;
+border: none;
+padding: 10px 20px;
+cursor: pointer;
+margin-top: 10px;
+}
+button:hover {
+background-color: #ffef09;
+}
